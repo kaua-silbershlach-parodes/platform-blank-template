@@ -1,2 +1,2 @@
 # mono-repo-blank-template
-For delete my all templates separeted in github, and put here all in one, different releases, to low 24 repositories, to 1, more space, and one repo with organized.
+Installable templates module of the **A Elite Estrangeira Institute** platform: all blank templates in one organized repository, each with its own release.
