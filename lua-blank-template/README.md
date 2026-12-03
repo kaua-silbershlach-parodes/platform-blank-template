@@ -1,0 +1,5 @@
+# lua-blank-template
+
+Blank template for lua, by A Elite Estrangeira, for the A Elite Estrangeira Institute production platform.
+
+This folder is the starting base for new lua applications: a minimal runnable entry point in `src/`, the operator interlock standard in `INTERLOCK.md`, and the company license. Build the application on this base; keep the interlock behavior in every workflow the application runs.
