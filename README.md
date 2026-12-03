@@ -8,6 +8,10 @@ The repository holds 77 blank-template folders: the platform and domain bases (M
 
 Work in this repository runs on tickets. Every step is a ticket with an ID and a priority — 1 EMERGENCY, 2 IMMEDIATE, 3 URGENT, 4 ROUTINE, 5 SCHEDULE. A response means the ticket is created and its number returned, and the ticket number is cited in every following communication: commits, releases, and status reports. Maintenance is scheduled with prior notice and never runs automatically. Security and integrity maintenance travels on its own tickets, separate from feature changes. A daily off-site backup protects the repository state.
 
+## Compatibility with Institute Commander Elite
+
+This model is compatible with Institute Commander Elite from the start. Tickets use the same checkpoint cycle fields the Commander displays — ticket ID, priority, recognized processes, and modifications — so a ticket from this repository loads into the Commander's checkpoint cycle details without conversion. The interlock carries the same semantics as the Commander's input interlock: inputs locked during an active workflow, unlocked only for the program's own fill and send, released when the workflow completes, is stopped, or is disarmed. Ticket decisions use the same approval markers the Commander already processes, and ticket summaries keep the same short form the Commander forwards, so status from these templates reaches the operator through the same channel as every other checkpoint.
+
 ## Trajectory to production
 
 - CP-PLAT-001 — Language folders created (priority 4 ROUTINE) — done: 68 folders, 272 files, 77 blank-template folders in total.
