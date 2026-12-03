@@ -1,2 +1,22 @@
 # mono-repo-blank-template
+
 Installable templates module of the **A Elite Estrangeira Institute** platform: all blank templates in one organized repository, each with its own release.
+
+The repository holds 77 blank-template folders: the platform and domain bases (Machinery, Electron, Capacitor, Blazor, Extractor, Banking, Cassino, Courtesan, Maturity) and 68 language templates. Every language template carries a minimal entry point, the operator interlock standard, and its operating system support. The full compatibility matrix lives in `COMPATIBILITY.md`: 13 languages are global strong across Windows, Linux, Android, and iOS; 47 reach all four systems counting limited paths; 20 are desktop and server; 1 is server-only.
+
+## Operating model
+
+Work in this repository runs on tickets. Every step is a ticket with an ID and a priority — 1 EMERGENCY, 2 IMMEDIATE, 3 URGENT, 4 ROUTINE, 5 SCHEDULE. A response means the ticket is created and its number returned, and the ticket number is cited in every following communication: commits, releases, and status reports. Maintenance is scheduled with prior notice and never runs automatically. Security and integrity maintenance travels on its own tickets, separate from feature changes. A daily off-site backup protects the repository state.
+
+## Trajectory to production
+
+- CP-PLAT-001 — Language folders created (priority 4 ROUTINE) — done: 68 folders, 272 files, 77 blank-template folders in total.
+- CP-PLAT-002 — Operating system compatibility matrix (priority 4 ROUTINE) — done: `COMPATIBILITY.md` plus per-template platform support.
+- CP-PLAT-003 — Real interlock code in every template (priority 3 URGENT): working lock and unlock per language — inputs locked during a workflow, unlocked only for the program's own fill and send, released on stop or completion. Order: the 13 global-strong languages first, then the limited-path group, then desktop and server.
+- CP-PLAT-004 — Runnable minimal application plus build and test proof per language (priority 3 URGENT): each folder builds and runs its minimal application with a passing test, verified per language in batches. No folder is production-ready before this proof.
+- CP-PLAT-005 — Platform adapters for Android and iOS (priority 4 ROUTINE): the Android and iOS build path wired per template for the global and limited-path languages.
+- CP-PLAT-006 — Continuous integration per folder (priority 4 ROUTINE): Windows and Linux build checks on every change; a failing folder blocks its own release only.
+- CP-PLAT-007 — One signed release per template (priority 5 SCHEDULE): each production-ready template gets its own release and update feed.
+- CP-PLAT-008 — Documentation and Institute framing (priority 5 SCHEDULE): per-template run instructions, repository About and topics, and the Institute module list kept in sync.
+- CP-PLAT-009 — Maintenance model (priority 5 SCHEDULE): scheduled maintenance windows announced in advance, daily off-site backup, and security maintenance separated from feature work.
+- CP-PLAT-010 — Production declaration (priority 5 SCHEDULE): the repository is declared production-ready when CP-PLAT-003 and CP-PLAT-004 are closed for every folder, CP-PLAT-005 is closed for the global tier, and continuous integration is green across the repository.
