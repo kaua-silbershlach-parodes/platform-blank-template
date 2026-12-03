@@ -2,7 +2,7 @@
 
 Installable templates module of the **A Elite Estrangeira Institute** platform: all blank templates in one organized repository, each with its own release.
 
-The repository holds 77 blank-template folders: the platform and domain bases (Machinery, Electron, Capacitor, Blazor, Extractor, Banking, Cassino, Courtesan, Maturity) and 68 language templates. Every language template carries a minimal entry point, the operator interlock standard, and its operating system support. The full compatibility matrix lives in `COMPATIBILITY.md`: 13 languages are global strong across Windows, Linux, Android, and iOS; 47 reach all four systems counting limited paths; 20 are desktop and server; 1 is server-only.
+The repository holds 169 blank-template folders: the platform and domain bases (Machinery, Electron, Capacitor, Blazor, Extractor, Banking, Cassino, Courtesan, Maturity) and 160 language templates, the complete producible set. Every language template carries a minimal entry point, the operator interlock standard, and its operating system support. The full compatibility matrix lives in `COMPATIBILITY.md`: 36 languages are global strong across Windows, Linux, Android, and iOS; 99 reach all four systems counting limited paths; the rest are desktop and server or server-only.
 
 ## Operating model
 
@@ -14,7 +14,7 @@ This model is compatible with Institute Commander Elite from the start. Tickets 
 
 ## Trajectory to production
 
-- CP-PLAT-001 — Language folders created (priority 4 ROUTINE) — done: 68 folders, 272 files, 77 blank-template folders in total.
+- CP-PLAT-001 — Language folders created (priority 4 ROUTINE) — done: 160 language folders, 169 blank-template folders in total, the complete producible set.
 - CP-PLAT-002 — Operating system compatibility matrix (priority 4 ROUTINE) — done: `COMPATIBILITY.md` plus per-template platform support.
 - CP-PLAT-003 — Real interlock code in every template (priority 3 URGENT): working lock and unlock per language — inputs locked during a workflow, unlocked only for the program's own fill and send, released on stop or completion. Order: the 13 global-strong languages first, then the limited-path group, then desktop and server.
 - CP-PLAT-004 — Runnable minimal application plus build and test proof per language (priority 3 URGENT): each folder builds and runs its minimal application with a passing test, verified per language in batches. No folder is production-ready before this proof.
