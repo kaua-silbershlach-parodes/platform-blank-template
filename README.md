@@ -14,13 +14,13 @@ This model is compatible with Institute Commander Elite from the start. Tickets 
 
 ## Trajectory to production
 
-- CP-PLAT-001 — Language folders created (priority 4 ROUTINE) — done: 160 language folders, 169 blank-template folders in total, the complete producible set.
-- CP-PLAT-002 — Operating system compatibility matrix (priority 4 ROUTINE) — done: `COMPATIBILITY.md` plus per-template platform support.
-- CP-PLAT-003 — Real interlock code in every template (priority 3 URGENT): working lock and unlock per language — inputs locked during a workflow, unlocked only for the program's own fill and send, released on stop or completion. Order: the 13 global-strong languages first, then the limited-path group, then desktop and server.
-- CP-PLAT-004 — Runnable minimal application plus build and test proof per language (priority 3 URGENT): each folder builds and runs its minimal application with a passing test, verified per language in batches. No folder is production-ready before this proof.
-- CP-PLAT-005 — Platform adapters for Android and iOS (priority 4 ROUTINE): the Android and iOS build path wired per template for the global and limited-path languages.
-- CP-PLAT-006 — Continuous integration per folder (priority 4 ROUTINE): Windows and Linux build checks on every change; a failing folder blocks its own release only.
-- CP-PLAT-007 — One signed release per template (priority 5 SCHEDULE): each production-ready template gets its own release and update feed.
-- CP-PLAT-008 — Documentation and Institute framing (priority 5 SCHEDULE): per-template run instructions, repository About and topics, and the Institute module list kept in sync.
-- CP-PLAT-009 — Maintenance model (priority 5 SCHEDULE): scheduled maintenance windows announced in advance, daily off-site backup, and security maintenance separated from feature work.
-- CP-PLAT-010 — Production declaration (priority 5 SCHEDULE): the repository is declared production-ready when CP-PLAT-003 and CP-PLAT-004 are closed for every folder, CP-PLAT-005 is closed for the global tier, and continuous integration is green across the repository.
+- Checkpoint Platform 001 — Language folders created (priority 4 ROUTINE) — done: 160 language folders, 169 blank-template folders in total, the complete producible set.
+- Checkpoint Platform 002 — Operating system compatibility matrix (priority 4 ROUTINE) — done: `COMPATIBILITY.md` plus per-template platform support.
+- Checkpoint Platform 003 — Real interlock code in every template (priority 3 URGENT): working lock and unlock per language — inputs locked during a workflow, unlocked only for the program's own fill and send, released on stop or completion. Order: the 13 global-strong languages first, then the limited-path group, then desktop and server.
+- Checkpoint Platform 004 — Runnable minimal application plus build and test proof per language (priority 3 URGENT): each folder builds and runs its minimal application with a passing test, verified per language in batches. No folder is production-ready before this proof.
+- Checkpoint Platform 005 — Platform adapters for Android and iOS (priority 4 ROUTINE): the Android and iOS build path wired per template for the global and limited-path languages.
+- Checkpoint Platform 006 — Continuous integration per folder (priority 4 ROUTINE): Windows and Linux build checks on every change; a failing folder blocks its own release only.
+- Checkpoint Platform 007 — One signed release per template (priority 5 SCHEDULE): each production-ready template gets its own release and update feed.
+- Checkpoint Platform 008 — Documentation and Institute framing (priority 5 SCHEDULE): per-template run instructions, repository About and topics, and the Institute module list kept in sync.
+- Checkpoint Platform 009 — Maintenance model (priority 5 SCHEDULE): scheduled maintenance windows announced in advance, daily off-site backup, and security maintenance separated from feature work.
+- Checkpoint Platform 010 — Production declaration (priority 5 SCHEDULE): the repository is declared production-ready when Checkpoint Platform 003 and Checkpoint Platform 004 are closed for every folder, Checkpoint Platform 005 is closed for the global tier, and continuous integration is green across the repository.

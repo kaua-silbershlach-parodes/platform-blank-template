@@ -1,161 +1,161 @@
 # Language detection for every template folder
-python-blank-template/** linguist-language=Python
-go-blank-template/** linguist-language=Go
-java-blank-template/** linguist-language=Java
-kotlin-blank-template/** linguist-language=Kotlin
-scala-blank-template/** linguist-language=Scala
-groovy-blank-template/** linguist-language=Groovy
-clojure-blank-template/** linguist-language=Clojure
-c-blank-template/** linguist-language=C
-cpp-blank-template/** linguist-language=C++
-zig-blank-template/** linguist-language=Zig
-nim-blank-template/** linguist-language=Nim
-d-blank-template/** linguist-language=D
-crystal-blank-template/** linguist-language=Crystal
-swift-blank-template/** linguist-language=Swift
-objective-c-blank-template/** linguist-language=Objective-C
-dart-blank-template/** linguist-language=Dart
-php-blank-template/** linguist-language=PHP
-ruby-blank-template/** linguist-language=Ruby
-perl-blank-template/** linguist-language=Perl
-raku-blank-template/** linguist-language=Raku
-lua-blank-template/** linguist-language=Lua
-tcl-blank-template/** linguist-language=Tcl
-vlang-blank-template/** linguist-language=V
-odin-blank-template/** linguist-language=Odin
-mojo-blank-template/** linguist-language=Mojo
-haskell-blank-template/** linguist-language=Haskell
-ocaml-blank-template/** linguist-language=OCaml
-fsharp-blank-template/** linguist-language=F#
-erlang-blank-template/** linguist-language=Erlang
-gleam-blank-template/** linguist-language=Gleam
-common-lisp-blank-template/** linguist-language=Common Lisp
-scheme-blank-template/** linguist-language=Scheme
-racket-blank-template/** linguist-language=Racket
-elm-blank-template/** linguist-language=Elm
-purescript-blank-template/** linguist-language=PureScript
-idris-blank-template/** linguist-language=Idris
-smalltalk-blank-template/** linguist-language=Smalltalk
-apl-blank-template/** linguist-language=APL
-r-blank-template/** linguist-language=R
-julia-blank-template/** linguist-language=Julia
-octave-blank-template/** linguist-language=MATLAB
-cobol-blank-template/** linguist-language=COBOL
-fortran-blank-template/** linguist-language=Fortran
-ada-blank-template/** linguist-language=Ada
-pascal-blank-template/** linguist-language=Pascal
-visual-basic-blank-template/** linguist-language=Visual Basic .NET
-abap-blank-template/** linguist-language=ABAP
-sql-blank-template/** linguist-language=SQL
-pl-sql-blank-template/** linguist-language=PLpgSQL
-tsql-blank-template/** linguist-language=TSQL
-bash-blank-template/** linguist-language=Shell
-powershell-blank-template/** linguist-language=PowerShell
-assembly-blank-template/** linguist-language=Assembly
-cuda-blank-template/** linguist-language=Cuda
-opencl-blank-template/** linguist-language=OpenCL
-glsl-blank-template/** linguist-language=GLSL
-hlsl-blank-template/** linguist-language=HLSL
-wgsl-blank-template/** linguist-language=WGSL
-solidity-blank-template/** linguist-language=Solidity
-vyper-blank-template/** linguist-language=Vyper
-move-blank-template/** linguist-language=Move
-cairo-blank-template/** linguist-language=Cairo
-clarity-blank-template/** linguist-language=Clarity
-rust-blank-template/** linguist-language=Rust
-elixir-blank-template/** linguist-language=Elixir
-typescript-blank-template/** linguist-language=TypeScript
-javascript-blank-template/** linguist-language=JavaScript
-csharp-blank-template/** linguist-language=C#
-html-blank-template/** linguist-language=HTML
-css-blank-template/** linguist-language=CSS
-xml-blank-template/** linguist-language=XML
-svg-blank-template/** linguist-language=SVG
-markdown-blank-template/** linguist-language=Markdown
-latex-blank-template/** linguist-language=TeX
-graphql-blank-template/** linguist-language=GraphQL
-webassembly-blank-template/** linguist-language=WebAssembly
-json-blank-template/** linguist-language=JSON
-yaml-blank-template/** linguist-language=YAML
-toml-blank-template/** linguist-language=TOML
-regex-blank-template/** linguist-language=Regular Expression
-haxe-blank-template/** linguist-language=Haxe
-vala-blank-template/** linguist-language=Vala
-gdscript-blank-template/** linguist-language=GDScript
-gml-blank-template/** linguist-language=Game Maker Language
-wolfram-blank-template/** linguist-language=Wolfram Language
-matlab-blank-template/** linguist-language=MATLAB
-sas-blank-template/** linguist-language=SAS
-carbon-blank-template/** linguist-language=Carbon
-verilog-blank-template/** linguist-language=Verilog
-vhdl-blank-template/** linguist-language=VHDL
-systemverilog-blank-template/** linguist-language=SystemVerilog
-lean-blank-template/** linguist-language=Lean
-agda-blank-template/** linguist-language=Agda
-coq-blank-template/** linguist-language=Coq
-sparql-blank-template/** linguist-language=SPARQL
-cypher-blank-template/** linguist-language=Cypher
-xquery-blank-template/** linguist-language=XQuery
-hcl-blank-template/** linguist-language=HCL
-nix-blank-template/** linguist-language=Nix
-cue-blank-template/** linguist-language=CUE
-jsonnet-blank-template/** linguist-language=Jsonnet
-starlark-blank-template/** linguist-language=Starlark
-cmake-blank-template/** linguist-language=CMake
-autohotkey-blank-template/** linguist-language=AutoHotkey
-applescript-blank-template/** linguist-language=AppleScript
-forth-blank-template/** linguist-language=Forth
-pl-i-blank-template/** linguist-language=PL/I
-rpg-blank-template/** linguist-language=RPGLE
-j-blank-template/** linguist-language=J
-q-blank-template/** linguist-language=q
-tact-blank-template/** linguist-language=Tact
-cadence-blank-template/** linguist-language=Cadence
-michelson-blank-template/** linguist-language=Michelson
-verse-blank-template/** linguist-language=Verse
-prolog-blank-template/** linguist-language=Prolog
-standard-ml-blank-template/** linguist-language=Standard ML
-eiffel-blank-template/** linguist-language=Eiffel
-modula-2-blank-template/** linguist-language=Modula-2
-factor-blank-template/** linguist-language=Factor
-io-blank-template/** linguist-language=Io
-bqn-blank-template/** linguist-language=BQN
-chapel-blank-template/** linguist-language=Chapel
-futhark-blank-template/** linguist-language=Futhark
-ats-blank-template/** linguist-language=ATS
-mercury-blank-template/** linguist-language=Mercury
-isabelle-blank-template/** linguist-language=Isabelle
-dafny-blank-template/** linguist-language=Dafny
-fstar-blank-template/** linguist-language=Fstar
-chisel-blank-template/** linguist-language=Scala
-bluespec-blank-template/** linguist-language=Bluespec
-spinalhdl-blank-template/** linguist-language=Scala
-gremlin-blank-template/** linguist-language=Groovy
-dax-blank-template/** linguist-language=DAX
-kql-blank-template/** linguist-language=Kusto
-promql-blank-template/** linguist-language=PromQL
-smt-lib-blank-template/** linguist-language=SMT
-minizinc-blank-template/** linguist-language=MiniZinc
-ampl-blank-template/** linguist-language=AMPL
-gams-blank-template/** linguist-language=GAMS
-dhall-blank-template/** linguist-language=Dhall
-nickel-blank-template/** linguist-language=Nickel
-kcl-blank-template/** linguist-language=KCL
-meson-blank-template/** linguist-language=Meson
-autoit-blank-template/** linguist-language=AutoIt
-vbscript-blank-template/** linguist-language=VBScript
-scilla-blank-template/** linguist-language=Scilla
-func-blank-template/** linguist-language=FunC
-fe-blank-template/** linguist-language=Fe
-huff-blank-template/** linguist-language=Huff
-angelscript-blank-template/** linguist-language=AngelScript
-squirrel-blank-template/** linguist-language=Squirrel
-ink-blank-template/** linguist-language=Ink
-renpy-blank-template/** linguist-language=Ren'Py
-stata-blank-template/** linguist-language=Stata
-spss-blank-template/** linguist-language=SPSS
-openscad-blank-template/** linguist-language=OpenSCAD
-lilypond-blank-template/** linguist-language=LilyPond
-supercollider-blank-template/** linguist-language=SuperCollider
-mumps-blank-template/** linguist-language=M
-snobol-blank-template/** linguist-language=SNOBOL
+python-blank-template/** linguist-language=Python linguist-detectable=true
+go-blank-template/** linguist-language=Go linguist-detectable=true
+java-blank-template/** linguist-language=Java linguist-detectable=true
+kotlin-blank-template/** linguist-language=Kotlin linguist-detectable=true
+scala-blank-template/** linguist-language=Scala linguist-detectable=true
+groovy-blank-template/** linguist-language=Groovy linguist-detectable=true
+clojure-blank-template/** linguist-language=Clojure linguist-detectable=true
+c-blank-template/** linguist-language=C linguist-detectable=true
+cpp-blank-template/** linguist-language=C++ linguist-detectable=true
+zig-blank-template/** linguist-language=Zig linguist-detectable=true
+nim-blank-template/** linguist-language=Nim linguist-detectable=true
+d-blank-template/** linguist-language=D linguist-detectable=true
+crystal-blank-template/** linguist-language=Crystal linguist-detectable=true
+swift-blank-template/** linguist-language=Swift linguist-detectable=true
+objective-c-blank-template/** linguist-language=Objective-C linguist-detectable=true
+dart-blank-template/** linguist-language=Dart linguist-detectable=true
+php-blank-template/** linguist-language=PHP linguist-detectable=true
+ruby-blank-template/** linguist-language=Ruby linguist-detectable=true
+perl-blank-template/** linguist-language=Perl linguist-detectable=true
+raku-blank-template/** linguist-language=Raku linguist-detectable=true
+lua-blank-template/** linguist-language=Lua linguist-detectable=true
+tcl-blank-template/** linguist-language=Tcl linguist-detectable=true
+vlang-blank-template/** linguist-language=V linguist-detectable=true
+odin-blank-template/** linguist-language=Odin linguist-detectable=true
+mojo-blank-template/** linguist-language=Mojo linguist-detectable=true
+haskell-blank-template/** linguist-language=Haskell linguist-detectable=true
+ocaml-blank-template/** linguist-language=OCaml linguist-detectable=true
+fsharp-blank-template/** linguist-language=F# linguist-detectable=true
+erlang-blank-template/** linguist-language=Erlang linguist-detectable=true
+gleam-blank-template/** linguist-language=Gleam linguist-detectable=true
+common-lisp-blank-template/** linguist-language=Common Lisp linguist-detectable=true
+scheme-blank-template/** linguist-language=Scheme linguist-detectable=true
+racket-blank-template/** linguist-language=Racket linguist-detectable=true
+elm-blank-template/** linguist-language=Elm linguist-detectable=true
+purescript-blank-template/** linguist-language=PureScript linguist-detectable=true
+idris-blank-template/** linguist-language=Idris linguist-detectable=true
+smalltalk-blank-template/** linguist-language=Smalltalk linguist-detectable=true
+apl-blank-template/** linguist-language=APL linguist-detectable=true
+r-blank-template/** linguist-language=R linguist-detectable=true
+julia-blank-template/** linguist-language=Julia linguist-detectable=true
+octave-blank-template/** linguist-language=MATLAB linguist-detectable=true
+cobol-blank-template/** linguist-language=COBOL linguist-detectable=true
+fortran-blank-template/** linguist-language=Fortran linguist-detectable=true
+ada-blank-template/** linguist-language=Ada linguist-detectable=true
+pascal-blank-template/** linguist-language=Pascal linguist-detectable=true
+visual-basic-blank-template/** linguist-language=Visual Basic .NET linguist-detectable=true
+abap-blank-template/** linguist-language=ABAP linguist-detectable=true
+sql-blank-template/** linguist-language=SQL linguist-detectable=true
+pl-sql-blank-template/** linguist-language=PLpgSQL linguist-detectable=true
+tsql-blank-template/** linguist-language=TSQL linguist-detectable=true
+bash-blank-template/** linguist-language=Shell linguist-detectable=true
+powershell-blank-template/** linguist-language=PowerShell linguist-detectable=true
+assembly-blank-template/** linguist-language=Assembly linguist-detectable=true
+cuda-blank-template/** linguist-language=Cuda linguist-detectable=true
+opencl-blank-template/** linguist-language=OpenCL linguist-detectable=true
+glsl-blank-template/** linguist-language=GLSL linguist-detectable=true
+hlsl-blank-template/** linguist-language=HLSL linguist-detectable=true
+wgsl-blank-template/** linguist-language=WGSL linguist-detectable=true
+solidity-blank-template/** linguist-language=Solidity linguist-detectable=true
+vyper-blank-template/** linguist-language=Vyper linguist-detectable=true
+move-blank-template/** linguist-language=Move linguist-detectable=true
+cairo-blank-template/** linguist-language=Cairo linguist-detectable=true
+clarity-blank-template/** linguist-language=Clarity linguist-detectable=true
+rust-blank-template/** linguist-language=Rust linguist-detectable=true
+elixir-blank-template/** linguist-language=Elixir linguist-detectable=true
+typescript-blank-template/** linguist-language=TypeScript linguist-detectable=true
+javascript-blank-template/** linguist-language=JavaScript linguist-detectable=true
+csharp-blank-template/** linguist-language=C# linguist-detectable=true
+html-blank-template/** linguist-language=HTML linguist-detectable=true
+css-blank-template/** linguist-language=CSS linguist-detectable=true
+xml-blank-template/** linguist-language=XML linguist-detectable=true
+svg-blank-template/** linguist-language=SVG linguist-detectable=true
+markdown-blank-template/** linguist-language=Markdown linguist-detectable=true
+latex-blank-template/** linguist-language=TeX linguist-detectable=true
+graphql-blank-template/** linguist-language=GraphQL linguist-detectable=true
+webassembly-blank-template/** linguist-language=WebAssembly linguist-detectable=true
+json-blank-template/** linguist-language=JSON linguist-detectable=true
+yaml-blank-template/** linguist-language=YAML linguist-detectable=true
+toml-blank-template/** linguist-language=TOML linguist-detectable=true
+regex-blank-template/** linguist-language=Regular Expression linguist-detectable=true
+haxe-blank-template/** linguist-language=Haxe linguist-detectable=true
+vala-blank-template/** linguist-language=Vala linguist-detectable=true
+gdscript-blank-template/** linguist-language=GDScript linguist-detectable=true
+gml-blank-template/** linguist-language=Game Maker Language linguist-detectable=true
+wolfram-blank-template/** linguist-language=Wolfram Language linguist-detectable=true
+matlab-blank-template/** linguist-language=MATLAB linguist-detectable=true
+sas-blank-template/** linguist-language=SAS linguist-detectable=true
+carbon-blank-template/** linguist-language=Carbon linguist-detectable=true
+verilog-blank-template/** linguist-language=Verilog linguist-detectable=true
+vhdl-blank-template/** linguist-language=VHDL linguist-detectable=true
+systemverilog-blank-template/** linguist-language=SystemVerilog linguist-detectable=true
+lean-blank-template/** linguist-language=Lean linguist-detectable=true
+agda-blank-template/** linguist-language=Agda linguist-detectable=true
+coq-blank-template/** linguist-language=Coq linguist-detectable=true
+sparql-blank-template/** linguist-language=SPARQL linguist-detectable=true
+cypher-blank-template/** linguist-language=Cypher linguist-detectable=true
+xquery-blank-template/** linguist-language=XQuery linguist-detectable=true
+hcl-blank-template/** linguist-language=HCL linguist-detectable=true
+nix-blank-template/** linguist-language=Nix linguist-detectable=true
+cue-blank-template/** linguist-language=CUE linguist-detectable=true
+jsonnet-blank-template/** linguist-language=Jsonnet linguist-detectable=true
+starlark-blank-template/** linguist-language=Starlark linguist-detectable=true
+cmake-blank-template/** linguist-language=CMake linguist-detectable=true
+autohotkey-blank-template/** linguist-language=AutoHotkey linguist-detectable=true
+applescript-blank-template/** linguist-language=AppleScript linguist-detectable=true
+forth-blank-template/** linguist-language=Forth linguist-detectable=true
+pl-i-blank-template/** linguist-language=PL/I linguist-detectable=true
+rpg-blank-template/** linguist-language=RPGLE linguist-detectable=true
+j-blank-template/** linguist-language=J linguist-detectable=true
+q-blank-template/** linguist-language=q linguist-detectable=true
+tact-blank-template/** linguist-language=Tact linguist-detectable=true
+cadence-blank-template/** linguist-language=Cadence linguist-detectable=true
+michelson-blank-template/** linguist-language=Michelson linguist-detectable=true
+verse-blank-template/** linguist-language=Verse linguist-detectable=true
+prolog-blank-template/** linguist-language=Prolog linguist-detectable=true
+standard-ml-blank-template/** linguist-language=Standard ML linguist-detectable=true
+eiffel-blank-template/** linguist-language=Eiffel linguist-detectable=true
+modula-2-blank-template/** linguist-language=Modula-2 linguist-detectable=true
+factor-blank-template/** linguist-language=Factor linguist-detectable=true
+io-blank-template/** linguist-language=Io linguist-detectable=true
+bqn-blank-template/** linguist-language=BQN linguist-detectable=true
+chapel-blank-template/** linguist-language=Chapel linguist-detectable=true
+futhark-blank-template/** linguist-language=Futhark linguist-detectable=true
+ats-blank-template/** linguist-language=ATS linguist-detectable=true
+mercury-blank-template/** linguist-language=Mercury linguist-detectable=true
+isabelle-blank-template/** linguist-language=Isabelle linguist-detectable=true
+dafny-blank-template/** linguist-language=Dafny linguist-detectable=true
+fstar-blank-template/** linguist-language=Fstar linguist-detectable=true
+chisel-blank-template/** linguist-language=Scala linguist-detectable=true
+bluespec-blank-template/** linguist-language=Bluespec linguist-detectable=true
+spinalhdl-blank-template/** linguist-language=Scala linguist-detectable=true
+gremlin-blank-template/** linguist-language=Groovy linguist-detectable=true
+dax-blank-template/** linguist-language=DAX linguist-detectable=true
+kql-blank-template/** linguist-language=Kusto linguist-detectable=true
+promql-blank-template/** linguist-language=PromQL linguist-detectable=true
+smt-lib-blank-template/** linguist-language=SMT linguist-detectable=true
+minizinc-blank-template/** linguist-language=MiniZinc linguist-detectable=true
+ampl-blank-template/** linguist-language=AMPL linguist-detectable=true
+gams-blank-template/** linguist-language=GAMS linguist-detectable=true
+dhall-blank-template/** linguist-language=Dhall linguist-detectable=true
+nickel-blank-template/** linguist-language=Nickel linguist-detectable=true
+kcl-blank-template/** linguist-language=KCL linguist-detectable=true
+meson-blank-template/** linguist-language=Meson linguist-detectable=true
+autoit-blank-template/** linguist-language=AutoIt linguist-detectable=true
+vbscript-blank-template/** linguist-language=VBScript linguist-detectable=true
+scilla-blank-template/** linguist-language=Scilla linguist-detectable=true
+func-blank-template/** linguist-language=FunC linguist-detectable=true
+fe-blank-template/** linguist-language=Fe linguist-detectable=true
+huff-blank-template/** linguist-language=Huff linguist-detectable=true
+angelscript-blank-template/** linguist-language=AngelScript linguist-detectable=true
+squirrel-blank-template/** linguist-language=Squirrel linguist-detectable=true
+ink-blank-template/** linguist-language=Ink linguist-detectable=true
+renpy-blank-template/** linguist-language=Ren'Py linguist-detectable=true
+stata-blank-template/** linguist-language=Stata linguist-detectable=true
+spss-blank-template/** linguist-language=SPSS linguist-detectable=true
+openscad-blank-template/** linguist-language=OpenSCAD linguist-detectable=true
+lilypond-blank-template/** linguist-language=LilyPond linguist-detectable=true
+supercollider-blank-template/** linguist-language=SuperCollider linguist-detectable=true
+mumps-blank-template/** linguist-language=M linguist-detectable=true
+snobol-blank-template/** linguist-language=SNOBOL linguist-detectable=true
