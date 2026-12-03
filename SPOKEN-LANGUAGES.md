@@ -10,9 +10,9 @@ Scope: human spoken languages, not programming languages. Reference scale: about
 - Voice coverage field per language: whether speech recognition and speech synthesis exist for that language, so a template never promises voice in a language without speech technology.
 - Locale wiring: the selected language drives interface text, dates, numbers, and text direction (left-to-right or right-to-left) through the platform locale system.
 
-## Use in Illuminati Dark Web Monitoring
+## Use across the A Elite Estrangeira Institute
 
-The same layer serves Illuminati Dark Web Monitoring. Its input is aggregates by language, country, and script; the fuzzy search runs over those aggregates so findings can be searched by language name, local name, country, or script, offline. Credentials are never read; only aggregates and metadata enter the search.
+The layer belongs to the A Elite Estrangeira Institute platform as a whole: every module loads the same local language data, fuzzy search, and SVG assets, so spoken-language support is identical across the platform. Modules that work with aggregates by language, country, and script — Illuminati Dark Web Monitoring among them — run the fuzzy search over those aggregates offline. Credentials are never read; only aggregates and metadata enter the search.
 
 ## Rules
 
