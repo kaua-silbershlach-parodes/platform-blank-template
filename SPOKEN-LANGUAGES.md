@@ -10,6 +10,10 @@ Scope: human spoken languages, not programming languages. Reference scale: about
 - Voice coverage field per language: whether speech recognition and speech synthesis exist for that language, so a template never promises voice in a language without speech technology.
 - Locale wiring: the selected language drives interface text, dates, numbers, and text direction (left-to-right or right-to-left) through the platform locale system.
 
+## Use in Illuminati Dark Web Monitoring
+
+The same layer serves Illuminati Dark Web Monitoring. Its input is aggregates by language, country, and script; the fuzzy search runs over those aggregates so findings can be searched by language name, local name, country, or script, offline. Credentials are never read; only aggregates and metadata enter the search.
+
 ## Rules
 
 - Language data is data, not code: adding a language never requires a code change.
